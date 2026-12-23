@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    padding: 10px 0;
+}
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.logo {
+    width: 45px;
+}
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.menu a {
+    text-decoration: none;
+    color: #333;
+}
+.menu a:hover {
+    color: #b94a42;
+}
+
+.hero {
+    background: #b94a42;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 90px;
+}
+.hero p {
+    margin: 10px 0 25px;
+    font-size: 24px;
+}
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.btn {
+    background: #f6b93b;
+    color: #333;
+    text-decoration: none;
+    padding: 10px 35px;
+    border-radius: 40px;
+    font-size: 30px;
+}
+.btn:hover {
+    background: #ffcb5c;
+}
+
+.about {
+    display: flex;
+    gap: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.about-text {
+    width: 50%;
+    font-size: 25px;
+}
+.card-pink {
+    background: linear-gradient(#ef8f8f, #f6c6c6);
+    color: #7a2020;
+    padding: 40px;
+    border-radius: 10px;
+}
+.card-red {
+    background: linear-gradient(#e0564e, #f0aaa4);
+    color: #5c1515;
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+.card-red ul {
+    list-style: none;
+}
+.promo {
+    display: inline-block;
+    background: #f7d154;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+.about-img {
+    width: 60%;
+}
+.burger {
+    text-align: right;
+    margin-bottom: 30px;
+}
+.burger img {
+    width: 100%;
+    max-width: 300px;
+}
+.price {
+    display: inline-block;
+    background: #9c2b21;
+    color: #fff;
+    padding: 3px 15px;
+    font-size: 24px;
+}
+
+.reviews {
+    background: linear-gradient(to right, #44302b, #b03a30); 
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+}
+.reviews h2 {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+.avatars {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.avatars img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.order {
+    display: flex;
+    gap: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.chef {
+    width: 50%;
+    text-align: center;
+}
+.chef img {
+    width: 100%;
+    max-width: 300px;
+}
+.chef p {
+    background: #e8e8e800;
+    padding: 10px;
+    max-width: 300px;
+    font-size: 24px;
+    margin: 0 auto;
+}
+.order-right {
+    width: 50%;
+}
+.logo-big {
+    width: 350px;
+    margin-bottom: 15px;
+}
+form {
+    background: linear-gradient(#f5eaea, #ecd9d9);
+    padding: 15px;
+}
+form label {
+    display: block;
+    font-size: 11px;
+    color: #888;
+    margin: 10px 0 5px;
+}
+form input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: #fff;
+}
+form button {
+    margin-top: 15px;
+    background: #222;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.footer {
+    background: linear-gradient(to right, #44302b, #b03a30);
+    color: #fff;
+    padding: 25px 0;
+    font-size: 13px;
+}
+.footer-inner {
+    display: flex;
+    justify-content: space-between; 
+}
+.stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 350px;      
+    margin-bottom: 15px;
+}
+.stores a {
+    background: #111;     
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 220px;   
+    text-align: center;
+}
+.team div {
+    width: 100px;
+    font-size: 10px;
+}
+.team img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 5px;
+}
+
+@media (max-width: 700px) {
+    .about, .order, .footer-inner {
+        flex-direction: column;
+    }
+    .about-text, .about-img, .chef, .order-right {
+        width: 100%;
+    }
+}
